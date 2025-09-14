@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>집켜줄게</title>
+
+    <!--파비콘-->
+    <link rel="icon" type="image/x-icon" href="파비콘.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #2E3B2E;
+            color: #333;
+        }
+
+        header {
+            background-color: #2E3B2E;
+            color: #fff; 
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            padding: 0.5rem 0;
+            width: 100%;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            position: relative;
+            transition: background-color 0.3s;
+        }
+
+        nav a::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background-color: #fff;
+            transition: width 0.3s;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            min-height: calc(100vh - 200px);
+        }
+
+        .left-section {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .right-section {
+            flex: 1;
+            color: #fff;
+            margin-right: 160px;
+            animation: fadeInUp 1s ease forwards;
+            opacity: 0;
+        }
+
+        .main img {
+            width: 400px;
+            height: 400px;
+            object-fit: contain;
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        .right-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            margin-left: 0;
+        }
+
+        .right-section p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #fff;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 2rem;
+        }
+
+        .cta-button {
+            padding: 0.5rem 2rem;
+            border: none;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .primary-button {
+            background-color: #C0C0A8;
+            color: white;
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            border: 1px solid #C0C0A8;
+            color: #C0C0A8;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            background-color: #2E3B2E;
+            color: #fff;
+            text-align: center;
+            padding: 1rem 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <div class="left-section">
+            <div class="main">
+                <img src="메인페이지.png" alt="Website Logo" id="logo">
+            </div>
+        </div>
+        <div class="right-section">
+            <h2>집켜줄게</h2>
+            <p>
+                당신의 소중한 보금자리를 지켜드립니다. '집켜줄게'는 AI 기술을 활용하여
+                빅데이터 분석을 통한 위험 매물 탐지부터 사전, 사후 예방 관리까지
+                든든한 AI 파트너가 되어드립니다. 안전한 전세 계약의 시작, '집켜줄게'가 함께합니다.
+            </p>
+            <div class="cta-buttons">
+                <a href="채팅방.html">
+                    <button class="cta-button primary-button">시작하기</button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Chatbot Inc. All rights reserved.</p>
+    </footer>
+</body>
+</html>
